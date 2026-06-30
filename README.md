@@ -1,5 +1,5 @@
 # Hi there 👋
-
+I'm Yuna.
 I'm a Computer Science enthusiast and a Robotics Engineering student.
 
 Passionate about Linux, Open Source, Systems Programming, and AI.
